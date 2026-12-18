@@ -1,5 +1,7 @@
 # LLM Model Output and Word Count Analysis
+## Project Visualization
 
+![LLM Model Comparison Chart](model-comparison-chart.png..png)
 ## Project Overview
 
 This project analyses word-count accuracy across five AI language models using Microsoft Excel. The objective was to evaluate how closely each model's generated word count matched its assigned target.
